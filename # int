@@ -1,0 +1,11 @@
+# int
+test = 5
+# float
+test2 = 5.6
+# str
+name = "Vlad"
+# bool
+status = True
+
+# приииивеееееет!!!!!!1111111!
+print( 555 )
